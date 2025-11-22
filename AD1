@@ -1,6 +1,0 @@
-def names_view():
-    names = ['Dominika','Ola','Ania','Basia','Agnieszka']
-    for name in names:
-        print(name)
-names_view()
-
