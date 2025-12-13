@@ -30,7 +30,7 @@ class Employee:
         return f'Employee: {self.first_name}, {self.last_name}, {self.hire_date}, {self.birth_date}, {self.city}, {self.street}, {self.zip_code}, {self.phone}'
 
 class Book:
-    def __init__(self, library, publication_date, author_name,  author_surname, number_of_pages):
+    def __init__(self, library: Library, publication_date, author_name,  author_surname, number_of_pages):
         self.library = library
         self.publication_date = publication_date
         self.author_name = author_name
@@ -42,7 +42,7 @@ class Book:
 
 
 class Order:
-    def __init__(self, employee, student, books ):
+    def __init__(self, employee: Employee, student, books: Book ):
         self.employee = employee
         self.student = student
         self.books = books
